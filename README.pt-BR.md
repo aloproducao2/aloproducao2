@@ -96,6 +96,9 @@ acompanham mudanças de seguidores do Instagram ao vivo.
 - Product Hunt: [CastDeck Local](https://www.producthunt.com/products/castdeck-local)
 - Perfil em inglês: [README.md](README.md)
 
+*Alguns repositórios aqui são forks de ferramentas que eu uso, testo e devolvo melhorias (VDO.Ninja, Oryx,
+go-srtla, ai-memory). O trabalho principal está nos projetos selecionados acima.*
+
 ---
 
 <sub>CastDeck é feito por Miguel Kallemback / flue.live. “CastDeck” e o logotipo são marcas; o código é

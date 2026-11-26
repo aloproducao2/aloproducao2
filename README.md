@@ -95,6 +95,9 @@ Instagram follower changes live.
 - Product Hunt: [CastDeck Local](https://www.producthunt.com/products/castdeck-local)
 - Portuguese profile: [README.pt-BR.md](README.pt-BR.md)
 
+*Some repositories here are forks of tools I use, test and contribute back to (VDO.Ninja, Oryx, go-srtla,
+ai-memory). The main work is in the selected projects above.*
+
 ---
 
 <sub>CastDeck is built by Miguel Kallemback / flue.live. “CastDeck” and the logo are trademarks; the code is
