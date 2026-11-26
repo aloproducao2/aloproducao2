@@ -43,7 +43,7 @@ por um link no navegador, monte a cena, grave localmente e transmita para vário
 - **Código aberto** — AGPL-3.0-only, com licença comercial opcional.
 
 [Site](https://cast.flue.live) · [Download](https://cast.flue.live/downloads.html) ·
-[Código-fonte](https://github.com/aloproducao2/castdeck-local)
+[Código-fonte](https://github.com/aloproducao2/castdeck-local) · [Apoie o projeto](https://apoia.se/casdecklocal)
 
 ### [CastDeck Plugins](https://github.com/aloproducao2/castdeck-local-plugins)
 

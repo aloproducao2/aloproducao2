@@ -43,7 +43,7 @@ link, compose scenes, record locally and stream to multiple destinations.
 - **Open source** — AGPL-3.0-only, with an optional commercial license.
 
 [Website](https://cast.flue.live) · [Download](https://cast.flue.live/downloads.html) ·
-[Source](https://github.com/aloproducao2/castdeck-local)
+[Source](https://github.com/aloproducao2/castdeck-local) · [Support the project](https://apoia.se/casdecklocal)
 
 ### [CastDeck Plugins](https://github.com/aloproducao2/castdeck-local-plugins)
 
