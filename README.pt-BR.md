@@ -6,13 +6,12 @@
 
 **Software de produção ao vivo, local-first.**
 
-Criador do **CastDeck Local** — um estúdio de transmissão ao vivo open-source e auto-hospedado, com
+Criador do **CastDeck** — um estúdio de transmissão ao vivo open-source e auto-hospedado, com
 videochamada pelo navegador, WebRTC multi-convidado, gravação local e multistream.
 
 [**Site**](https://cast.flue.live) · [**CastDeck**](https://github.com/aloproducao2/castdeck-local) ·
-[**Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) ·
-[**LinkedIn**](https://www.linkedin.com/in/miguel-kallemback-5b42178b/) ·
-[**Instagram**](https://www.instagram.com/miguel_kallemback/) · [**English**](README.md)
+[**CastDeck para OBS**](https://github.com/aloproducao2/castdeck-obs) ·
+[**Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) · [**English**](README.md)
 
 <a href="https://www.producthunt.com/products/castdeck-local?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-castdeck-local" target="_blank" rel="noopener noreferrer"><img alt="CastDeck Local - Your free, open-source alternative to StreamYard | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1301120&amp;theme=light&amp;t=1793684308962"></a>
 
@@ -22,11 +21,13 @@ videochamada pelo navegador, WebRTC multi-convidado, gravação local e multistr
 
 ## 👋 Olá, eu sou Miguel
 
-Sou desenvolvedor brasileiro e construo ferramentas para criadores, igrejas, escolas e emissoras
-independentes que querem programas profissionais **sem entregar o estúdio para a nuvem**.
+Sou desenvolvedor brasileiro e construo software de produção ao vivo que roda na
+sua própria máquina. Gosto de ferramentas discretas, limites honestos e coisas que
+continuam funcionando quando a internet não funciona.
 
-Me importo com as partes pouco glamourosas do vídeo ao vivo: áudio do convidado sem eco, gravação que não
-falha, uma mesa que se comporta como hardware — e software que é honesto sobre seus limites.
+A maior parte do meu trabalho é sobre as partes pouco glamourosas do vídeo ao vivo:
+áudio do convidado sem eco, gravação que não falha, uma mesa que se comporta como
+hardware — e software honesto sobre o que faz e o que ainda não faz.
 
 ## 🚀 Trabalhos selecionados
 
@@ -45,6 +46,13 @@ por um link no navegador, monte a cena, grave localmente e transmita para vário
 [Site](https://cast.flue.live) · [Download](https://cast.flue.live/downloads.html) ·
 [Código-fonte](https://github.com/aloproducao2/castdeck-local) · [Apoie o projeto](https://apoia.se/casdecklocal)
 
+### [CastDeck para OBS](https://github.com/aloproducao2/castdeck-obs)
+
+O estúdio do CastDeck dentro do OBS Studio: palco, convidados, cenas, layouts e
+PGM em um dock nativo, com servidor headless e configuração limpa de câmera/mic.
+
+`OBS Studio` · `C` · `WebRTC` · `Inno Setup`
+
 ### [CastDeck Plugins](https://github.com/aloproducao2/castdeck-local-plugins)
 
 Um catálogo de plugins assinado para o CastDeck, feito para instalação em um clique e para agentes de IA
@@ -52,17 +60,11 @@ criarem, validarem e instalarem plugins por um kit de ferramentas MCP.
 
 `Node.js` · `JSON Schema` · `MCP`
 
-### [Spygram](https://github.com/aloproducao2/spygram-frontend)
-
-Um experimento full-stack de dados em tempo real: dashboard em Next.js e backend Fastify/WebSocket que
-acompanham mudanças de seguidores do Instagram ao vivo.
-
-`Next.js` · `Fastify` · `TypeScript` · `WebSocket`
-
 ## 🎬 No que estou trabalhando
 
 - **CastDeck 2.x** — multicâmera automático a partir de um único sinal, replay/VAR instantâneo, saída
   vertical e uma interface mais rápida.
+- **CastDeck para OBS** — levar o estúdio para dentro do OBS sem uma segunda janela.
 - **Produção ao vivo para agentes** — plugins, ferramentas MCP e APIs que permitem que assistentes montem
   e operem fluxos de transmissão.
 - **Encanamento de baixa latência** — WebRTC, WHIP, SRT/RTMP, captura UVC e a confiabilidade sem graça
@@ -91,13 +93,11 @@ acompanham mudanças de seguidores do Instagram ao vivo.
 ## 🌎 Onde me encontrar
 
 - Site / downloads: [cast.flue.live](https://cast.flue.live)
-- LinkedIn: [miguel-kallemback](https://www.linkedin.com/in/miguel-kallemback-5b42178b/)
-- Instagram: [@miguel_kallemback](https://www.instagram.com/miguel_kallemback/)
 - Product Hunt: [CastDeck Local](https://www.producthunt.com/products/castdeck-local)
 - Perfil em inglês: [README.md](README.md)
 
-*Alguns repositórios aqui são forks de ferramentas que eu uso, testo e devolvo melhorias (VDO.Ninja, Oryx,
-go-srtla, ai-memory). O trabalho principal está nos projetos selecionados acima.*
+*Alguns repositórios aqui são forks de ferramentas que eu uso, testo e devolvo melhorias. O trabalho
+principal está nos projetos selecionados acima.*
 
 ---
 
