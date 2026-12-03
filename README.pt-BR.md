@@ -1,94 +1,74 @@
 <div align="center">
 
-<img src="https://cast.flue.live/assets/img/estudio-grade.png" alt="Estúdio do CastDeck Local com convidados e mesa de corte" width="100%">
+<img src="https://github.com/aloproducao2.png" width="132" alt="Miguel Kallemback" style="border-radius:50%">
 
 # Miguel Kallemback
 
-**Software de produção ao vivo, local-first.**
+**Desenvolvedor de ferramentas local-first para vídeo ao vivo.**
 
-Criador do **CastDeck** — um estúdio de transmissão ao vivo open-source e auto-hospedado, com
-videochamada pelo navegador, WebRTC multi-convidado, gravação local e multistream.
+Brasil · produção ao vivo · WebRTC · código aberto
 
-[**Site**](https://cast.flue.live) · [**CastDeck**](https://github.com/aloproducao2/castdeck-local) ·
-[**CastDeck para OBS**](https://github.com/aloproducao2/castdeck-obs) ·
-[**Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) · [**English**](README.md)
-
-<a href="https://www.producthunt.com/products/castdeck-local?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-castdeck-local" target="_blank" rel="noopener noreferrer"><img alt="CastDeck Local - Your free, open-source alternative to StreamYard | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1301120&amp;theme=light&amp;t=1793684308962"></a>
+[**Site**](https://cast.flue.live) · [**GitHub**](https://github.com/aloproducao2) ·
+[**English**](README.md)
 
 </div>
 
 ---
 
-## 👋 Olá, eu sou Miguel
+## 👋 Sobre mim
 
-Sou desenvolvedor brasileiro e construo software de produção ao vivo que roda na
-sua própria máquina. Gosto de ferramentas discretas, limites honestos e coisas que
-continuam funcionando quando a internet não funciona.
+Sou Miguel, desenvolvedor brasileiro. Construo software para quem quer produzir
+ao vivo com as próprias mãos — igrejas, escolas, emissoras independentes e
+criadores que preferem ser donos do estúdio em vez de alugá-lo por hora.
 
-A maior parte do meu trabalho é sobre as partes pouco glamourosas do vídeo ao vivo:
-áudio do convidado sem eco, gravação que não falha, uma mesa que se comporta como
-hardware — e software honesto sobre o que faz e o que ainda não faz.
+Me importo com as partes discretas e pouco glamourosas do vídeo ao vivo: áudio
+do convidado sem eco, gravação que não falha, uma mesa que se comporta como
+hardware. Gosto de ferramentas que saem do caminho, rodam em máquinas comuns e
+são honestas sobre seus limites.
 
-## 🚀 Trabalhos selecionados
-
-### [CastDeck Local](https://github.com/aloproducao2/castdeck-local) · principal
-
-Um estúdio de live auto-hospedado e alternativa ao StreamYard. Abra o app no computador, convide pessoas
-por um link no navegador, monte a cena, grave localmente e transmita para vários destinos.
-
-- **Convidados por link** — sem conta, sem instalar, Chrome/Edge no celular ou no PC.
-- **Mix-minus de verdade** — o convidado ouve o programa, não a própria voz atrasada.
-- **Cenas, layouts e áudio profissional** — prévia/PGM, compartilhar tela, mixer, VU em dBFS e redução de ruído.
-- **Entrega** — multistream RTMP/RTMPS/SRT, MP4 local e 9:16 simultâneo.
-- **Extras** — replay/VAR instantâneo, multicâmera automático, NDI e catálogo de plugins.
-- **Código aberto** — AGPL-3.0-only, com licença comercial opcional.
-
-[Site](https://cast.flue.live) · [Download](https://cast.flue.live/downloads.html) ·
-[Código-fonte](https://github.com/aloproducao2/castdeck-local) · [Apoie o projeto](https://apoia.se/casdecklocal)
-
-### [CastDeck para OBS](https://github.com/aloproducao2/castdeck-obs)
-
-O estúdio do CastDeck dentro do OBS Studio: palco, convidados, cenas, layouts e
-PGM em um dock nativo, com servidor headless e configuração limpa de câmera/mic.
-
-`OBS Studio` · `C` · `WebRTC` · `Inno Setup`
-
-### [CastDeck Plugins](https://github.com/aloproducao2/castdeck-local-plugins)
-
-Um catálogo de plugins assinado para o CastDeck, feito para instalação em um clique e para agentes de IA
-criarem, validarem e instalarem plugins por um kit de ferramentas MCP.
-
-`Node.js` · `JSON Schema` · `MCP`
+A maior parte do que publico é **local-first**: vídeo, áudio e chaves ficam no
+seu computador. Sem conta na nuvem para entrar ao vivo.
 
 ## 🎬 No que estou trabalhando
 
-- **CastDeck 2.x** — multicâmera automático a partir de um único sinal, replay/VAR instantâneo, saída
-  vertical e uma interface mais rápida.
-- **CastDeck para OBS** — levar o estúdio para dentro do OBS sem uma segunda janela.
-- **Produção ao vivo para agentes** — plugins, ferramentas MCP e APIs que permitem que assistentes montem
-  e operem fluxos de transmissão.
-- **Encanamento de baixa latência** — WebRTC, WHIP, SRT/RTMP, captura UVC e a confiabilidade sem graça
-  em volta de tudo isso.
+- **CastDeck** — estúdio ao vivo open-source e auto-hospedado, com convidados pelo
+  navegador, WebRTC multi-convidado, gravação local e multistream.
+- **CastDeck para OBS** — o estúdio do CastDeck dentro do OBS Studio, como dock.
+- **Produção ao vivo para agentes** — plugins, ferramentas MCP e APIs para
+  assistentes ajudarem a montar e operar fluxos de transmissão.
+- **Encanamento de baixa latência** — WebRTC, WHIP, SRT/RTMP e captura UVC, com a
+  confiabilidade chata em volta de tudo isso.
 
-## 🛠️ Tecnologias
+## 🚀 Projetos selecionados
+
+| Projeto | O que é |
+|---|---|
+| [**CastDeck Local**](https://github.com/aloproducao2/castdeck-local) | Estúdio ao vivo auto-hospedado: convidados por link, cenas, áudio pro, gravação local e multistream. |
+| [**CastDeck para OBS**](https://github.com/aloproducao2/castdeck-obs) | O estúdio do CastDeck como dock do OBS, com servidor headless e PGM para convidados. |
+| [**CastDeck Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) | Catálogo assinado de plugins para instalação em um clique e plugins criados por IA via MCP. |
+
+Os principais são código aberto (AGPL-3.0-only) e o código está nos repositórios
+acima.
+
+## 🧭 Como eu construo
+
+- **Local-first** — sua máquina, sua mídia, suas chaves.
+- **Experiência do convidado primeiro** — a chamada é o produto, não um item de checklist.
+- **Confiabilidade sem drama** — custo previsível, sem limite de plano, sem surpresa.
+- **Aberto por padrão** — arquitetura documentada e licenças claras.
+- **Engenharia honesta** — medir, dizer o que funciona e o que ainda não.
+
+## 🛠️ Ferramentas
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-## 📌 Como eu construo
-
-- **Local-first** — vídeo, áudio e chaves ficam na sua máquina.
-- **Experiência do convidado primeiro** — a videochamada é o produto, não um item de checklist.
-- **Confiabilidade sem drama** — gravação local, custo previsível, sem limite de plano.
-- **Aberto por padrão** — código AGPL-3.0, arquitetura documentada, licenças claras.
-- **Engenharia honesta** — conhecer os limites, medir e dizer o que ainda não funciona.
 
 ## 🌎 Onde me encontrar
 
@@ -96,10 +76,10 @@ criarem, validarem e instalarem plugins por um kit de ferramentas MCP.
 - Product Hunt: [CastDeck Local](https://www.producthunt.com/products/castdeck-local)
 - Perfil em inglês: [README.md](README.md)
 
-*Alguns repositórios aqui são forks de ferramentas que eu uso, testo e devolvo melhorias. O trabalho
-principal está nos projetos selecionados acima.*
+*Alguns repositórios aqui são forks de ferramentas que eu uso, testo e devolvo
+melhorias. O trabalho principal está nos projetos selecionados acima.*
 
 ---
 
-<sub>CastDeck é feito por Miguel Kallemback / flue.live. “CastDeck” e o logotipo são marcas; o código é
-AGPL-3.0. StreamYard é marca de seus respectivos donos; sem afiliação.</sub>
+<sub>Obrigado pela visita. Se você constrói algo para produção ao vivo, fique à
+vontade para abrir uma issue ou discussão em qualquer um dos repositórios.</sub>

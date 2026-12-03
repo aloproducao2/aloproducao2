@@ -1,93 +1,74 @@
 <div align="center">
 
-<img src="https://cast.flue.live/assets/img/estudio-grade.png" alt="CastDeck Local studio with guests and switcher" width="100%">
+<img src="https://github.com/aloproducao2.png" width="132" alt="Miguel Kallemback" style="border-radius:50%">
 
 # Miguel Kallemback
 
-**Local-first live production software.**
+**Developer building local-first tools for live video.**
 
-Creator of **CastDeck** — an open-source, self-hosted live streaming studio with
-browser-based video calls, multi-guest WebRTC, local recording and multistream.
+Brazil · live production · WebRTC · open source
 
-[**Website**](https://cast.flue.live) · [**CastDeck**](https://github.com/aloproducao2/castdeck-local) ·
-[**CastDeck for OBS**](https://github.com/aloproducao2/castdeck-obs) ·
-[**Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) · [**Português**](README.pt-BR.md)
-
-<a href="https://www.producthunt.com/products/castdeck-local?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-castdeck-local" target="_blank" rel="noopener noreferrer"><img alt="CastDeck Local - Your free, open-source alternative to StreamYard | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1301120&amp;theme=light&amp;t=1793684308962"></a>
+[**Website**](https://cast.flue.live) · [**GitHub**](https://github.com/aloproducao2) ·
+[**Português**](README.pt-BR.md)
 
 </div>
 
 ---
 
-## 👋 Hi, I'm Miguel
+## 👋 About me
 
-I'm a Brazilian developer who builds live production software that runs on your
-own hardware. I like quiet tools, honest limits and things that keep working when
-the internet doesn't.
+I'm Miguel, a developer from Brazil. I build software for people who want to run
+their own live shows — churches, schools, independent broadcasters and creators
+who would rather own the studio than rent it by the hour.
 
-Most of my work is about the unglamorous parts of live video: guest audio without
-echo, recording that doesn't fail, a mixer that behaves like hardware — and
-software that is honest about what it can and cannot do.
+I care about the quiet, unglamorous parts of live video: guest audio without
+echo, recording that doesn't fail, a mixer that behaves like hardware. I like
+tools that stay out of the way, work on ordinary machines and are honest about
+their limits.
 
-## 🚀 Selected work
-
-### [CastDeck Local](https://github.com/aloproducao2/castdeck-local) · flagship
-
-A self-hosted live studio and StreamYard alternative. Open the desktop app, invite guests with a browser
-link, compose scenes, record locally and stream to multiple destinations.
-
-- **Guests by link** — no account, no install, Chrome/Edge on phone or desktop.
-- **Real mix-minus** — guests hear the program, not their own delayed voice.
-- **Scenes, layouts and pro audio** — preview/PGM, screen share, mixer, dBFS meters and noise reduction.
-- **Delivery** — RTMP/RTMPS/SRT multistream, local MP4 and simultaneous 9:16.
-- **Extras** — instant replay/VAR, automatic multi-camera, NDI and a plugin catalog.
-- **Open source** — AGPL-3.0-only, with an optional commercial license.
-
-[Website](https://cast.flue.live) · [Download](https://cast.flue.live/downloads.html) ·
-[Source](https://github.com/aloproducao2/castdeck-local) · [Support the project](https://apoia.se/casdecklocal)
-
-### [CastDeck for OBS](https://github.com/aloproducao2/castdeck-obs)
-
-The CastDeck studio inside OBS Studio: stage, guests, scenes, layouts and PGM
-in a native OBS dock, with a headless server and a clean camera/mic setup.
-
-`OBS Studio` · `C` · `WebRTC` · `Inno Setup`
-
-### [CastDeck Plugins](https://github.com/aloproducao2/castdeck-local-plugins)
-
-A signed plugin catalog for CastDeck, built for one-click installs and for AI agents to author, validate
-and install plugins through an MCP toolkit.
-
-`Node.js` · `JSON Schema` · `MCP`
+Most of what I publish is **local-first**: video, audio and keys stay on your
+computer. No cloud account required to go live.
 
 ## 🎬 What I'm working on
 
-- **CastDeck 2.x** — automatic multi-camera from a single signal, instant replay/VAR, vertical output and
-  a faster studio UI.
-- **CastDeck for OBS** — bringing the studio into OBS without a second window.
-- **Agent-friendly live production** — plugins, MCP tools and APIs that let assistants build and operate
-  broadcast workflows.
-- **Low-latency plumbing** — WebRTC, WHIP, SRT/RTMP, UVC capture and the boring reliability around them.
+- **CastDeck** — an open-source, self-hosted live studio with browser guests,
+  multi-guest WebRTC, local recording and multistream.
+- **CastDeck for OBS** — the CastDeck studio inside OBS Studio, as a native dock.
+- **Agent-friendly live production** — plugins, MCP tools and APIs that let
+  assistants help build and operate broadcast workflows.
+- **Low-latency plumbing** — WebRTC, WHIP, SRT/RTMP and UVC capture, plus the
+  boring reliability around them.
 
-## 🛠️ Stack
+## 🚀 Selected projects
+
+| Project | What it is |
+|---|---|
+| [**CastDeck Local**](https://github.com/aloproducao2/castdeck-local) | Self-hosted live studio: guests by link, scenes, pro audio, local recording and multistream. |
+| [**CastDeck for OBS**](https://github.com/aloproducao2/castdeck-obs) | The CastDeck studio as an OBS dock, with a headless server and PGM for guests. |
+| [**CastDeck Plugins**](https://github.com/aloproducao2/castdeck-local-plugins) | Signed plugin catalog for one-click installs and AI-authored plugins via MCP. |
+
+The flagships are open source (AGPL-3.0-only) and the code is in the repositories
+above.
+
+## 🧭 How I build
+
+- **Local-first** — your machine, your media, your keys.
+- **Guest experience first** — the call is the product, not a checkbox.
+- **Boring reliability** — predictable costs, no plan limits, no surprises.
+- **Open by default** — documented architecture and clear licenses.
+- **Honest engineering** — measure, say what works and what doesn't.
+
+## 🛠️ Toolbox
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-
-## 📌 How I build
-
-- **Local-first** — video, audio and keys stay on your machine.
-- **Guest experience first** — the video call is the product, not a checkbox.
-- **Boring reliability** — local recording, predictable costs, no plan limits.
-- **Open by default** — AGPL-3.0 code, documented architecture, clear licenses.
-- **Honest engineering** — know the limits, measure, and say what does not work yet.
 
 ## 🌎 Elsewhere
 
@@ -95,10 +76,10 @@ and install plugins through an MCP toolkit.
 - Product Hunt: [CastDeck Local](https://www.producthunt.com/products/castdeck-local)
 - Portuguese profile: [README.pt-BR.md](README.pt-BR.md)
 
-*Some repositories here are forks of tools I use, test and contribute back to. The main work is in the
-selected projects above.*
+*Some repositories here are forks of tools I use, test and contribute back to.
+The main work is in the selected projects above.*
 
 ---
 
-<sub>CastDeck is built by Miguel Kallemback / flue.live. “CastDeck” and the logo are trademarks; the code is
-AGPL-3.0. StreamYard is a trademark of its respective owners; no affiliation.</sub>
+<sub>Thanks for stopping by. If you're building something for live production,
+feel free to open an issue or a discussion in any of the repositories.</sub>
